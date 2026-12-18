@@ -1,6 +1,12 @@
 <?php
 
 require('./Jasa.php');
+require('./virtualaccount.php');
+require('./qris.php');
+
+use Pbo\Marketplace\Jasa;
+use Pbo\Marketplace\virtualaccount;
+use Pbo\Marketplace\qris;
 
 use Pbo\Marketplace\Jasa;
 
@@ -28,4 +34,5 @@ echo "<br/>";
 echo "Total harga setelah pajak: Rp." . $produk->total();
 echo "<br/>";
 
+echo "Metode pembayaran: " . $produk->payment(new qris());
 echo "Metode pembayaran: " . $produk->payment('tf');
