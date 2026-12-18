@@ -8,6 +8,8 @@ use Pbo\Marketplace\Jasa;
 use Pbo\Marketplace\virtualaccount;
 use Pbo\Marketplace\qris;
 
+use Pbo\Marketplace\Jasa;
+
 // object
 $produk = new Jasa();
 
@@ -33,3 +35,4 @@ echo "Total harga setelah pajak: Rp." . $produk->total();
 echo "<br/>";
 
 echo "Metode pembayaran: " . $produk->payment(new qris());
+echo "Metode pembayaran: " . $produk->payment('tf');
